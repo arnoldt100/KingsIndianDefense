@@ -1,1 +1,42 @@
 \chapter{The Four Pawns Attack}
+
+\section{The Four Pawns Attack}
+\resumechessgame[id=FourPawnsAttack,
+moveid=5b]
+\lfigure
+\begin{figure}[H]
+\lfigure
+\centering
+\chessboard[showmover=true,
+storefen=FourPawnsAttackA]
+\caption*{Fig.\thefigurecnt\\Position after 5. f5}
+\end{figure}
+
+White's central pawns look menacing, but his development is lacking---
+only one piece is developed and he is several moves from castling.
+Conversely, Black is better developed and plans c5 to challenge White's
+center. Playing c5 now or the next move often transposes into each
+other. The author prefers playing 5... c5 now---it is more forcing.\newline
+
+\mainline{5... c5\xskakset{tag=A}}
+\newline
+
+White has two main responses to Black's c5: 6.d5 and dxc5. White's
+recommended response is 6. d5 which results in Benoni-like pawn
+formation. Less played is 6. dxc5 which results in Maroczy-bind-like
+pawn formations. 
+
+\section{Variation 5... c5 6. d5}
+\newchessgame[id=FourPawnsAttackA,
+restorefen=FourPawnsAttackA,
+moveid=5w]
+\mainline{5. f4 c5 6. d5}
+\begin{figure}[H]
+\lfigure
+\centering
+\chessboard[showmover=true]
+\caption*{Fig.\thefigurecnt\\Position after 6. d5}
+\end{figure}
+
+\section{Variation 5... c5 6. cxd5}
+

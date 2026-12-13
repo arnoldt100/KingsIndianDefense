@@ -1,6 +1,8 @@
 \documentclass[12]{book}
 \usepackage{skak}
 \usepackage{xskak}
+\usepackage{float}
+\usepackage{caption} % Required for \caption* (no figure number)
 \xskakset{style=UF}
 
 \usepackage{titlesec}
@@ -17,13 +19,11 @@
 
 % Defining the global figure counter.
 \newcounter{figurecnt}
-\setcounter{figurecnt}{1}
+\setcounter{figurecnt}{0}
 
 % Defining a command to label a figure.
 \newcommand{\lfigure}{
-    \textbf{\thefigurecnt}
-    \addtocounter{figurecnt}{1}
-    \bigskip}
+    \addtocounter{figurecnt}{1}}
 \xskaknewpgninfo[no]{initialfigure}
 
 % Define an xskakcomment command
