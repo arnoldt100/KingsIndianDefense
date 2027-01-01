@@ -9,14 +9,16 @@
 \usepackage[
 top=1in,
 headheight=15pt,
-headsep=0.25in
+headsep=0.25in,
+bottom=0.75in,
+footskip=15pt
 ]{geometry}
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 \fancyhf{}% Clears all default header and footer fields
 \fancyhead[L]{\parbox[t]{0.8\textwidth}{\raggedright\leftmark}}
 \fancyhead[R]{\thepage}
-\fancyfoot[C]{\thepage}   % Page number in the center footer
+\fancyfoot[C]{\bfseries\thepage}   % Page number in the center footer
 
 \xskakset{style=UF}
 
